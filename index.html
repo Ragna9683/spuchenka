@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="Spuchenka. Suplementy i sprzęt treningowy. Przeglądaj katalog, porównuj produkty i przygotuj zapytanie." data-i18n-content="site.description">
+  <title>Spuchenka — Suplementy i sprzęt treningowy</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#catalog" data-i18n="site.skip">Przejdź do katalogu</a>
+  <header class="store-header">
+    <a class="store-brand" href="#top" aria-label="Spuchenka, początek strony" data-i18n-aria="site.home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M9 3h17l-4 5H12l-2 3h10l-3 5H3L9 3Zm-3 15h9l-3 5H1l5-5Zm9 5 4-5h6l-3 5h-7Z" fill="currentColor"/>
+      </svg>
+      <span>SPUCHENKA</span>
+    </a>
+    <nav class="store-nav" aria-label="Główna nawigacja" data-i18n-aria="site.nav">
+      <a href="#catalog" data-shop-category="all" data-i18n="site.catalog">Katalog</a>
+      <a href="#catalog" data-shop-category="nutrition" data-i18n="site.nutrition">Suplementy</a>
+      <a href="#catalog" data-shop-category="gear" data-i18n="site.gear">Sprzęt</a>
+      <a href="#training-line" class="store-nav-training" data-i18n="line.nav">Zestawy</a>
+    </nav>
+    <div class="store-actions">
+      <label class="store-language">
+        <span class="store-visually-hidden" data-i18n="site.language">Język</span>
+        <span class="store-language-current" aria-hidden="true">PL</span>
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <select data-language>
+          <option value="pl" lang="pl">Polski</option>
+          <option value="en" lang="en">English</option>
+          <option value="ru" lang="ru">Русский</option>
+        </select>
+      </label>
+      <button class="store-cart" type="button" data-open-cart>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l1.1 13H3.9L5 8Zm4 1V6a3 3 0 0 1 6 0v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="store-cart-label" data-i18n="site.cart">Koszyk</span>
+        <span class="store-cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="campaign" aria-labelledby="campaign-title">
+      <div class="campaign-visual">
+        <img src="./assets/training.webp" alt="" width="1920" height="1280" fetchpriority="high">
+      </div>
+      <div class="campaign-inner">
+        <h1 id="campaign-title"><span data-i18n="site.headline">Forma jest</span> <span data-i18n="site.headlineAccent">w ruchu.</span></h1>
+        <p data-i18n="site.intro">Sprzęt na salę, akcesoria i suplementy do Twojego treningu.</p>
+        <div class="campaign-actions">
+          <a class="campaign-cta" href="#catalog" data-shop-category="all">
+            <span data-i18n="site.browse">Przeglądaj katalog</span>
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="campaign-inquiry" type="button" data-open-inquiry data-i18n="site.inquiry">Złóż zapytanie</button>
+        </div>
+      </div>
+    </section>
+    <section id="catalog"></section>
+    <section class="training-line" id="training-line" hidden></section>
+  </main>
+
+  <footer class="store-footer">
+    <div>
+      <a href="#top" class="store-footer-brand">SPUCHENKA</a>
+      <p data-i18n="site.demonstration">Projekt sklepu demonstracyjnego.</p>
+    </div>
+    <a class="store-photo-credit" href="https://www.pexels.com/photo/person-holding-barbell-841130/" data-i18n="site.photoCredit">Fotografia treningowa: Victor Freitas / Pexels</a>
+    <a class="store-footer-up" href="#top">
+      <span data-i18n="site.top">Do góry</span>
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </footer>
+  <script src="./site.js" defer></script>
+</body>
+</html>
